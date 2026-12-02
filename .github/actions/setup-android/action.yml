@@ -64,7 +64,7 @@ runs:
       if: ${{ inputs.setup-ruby == 'true' }}
       uses: ruby/setup-ruby@v1
       with:
-        ruby-version: '3.3.0'
+        ruby-version: '3.3'
         bundler-cache: true
         working-directory: './androidHyperskillApp'
 
